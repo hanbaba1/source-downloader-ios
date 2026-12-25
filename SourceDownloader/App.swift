@@ -442,7 +442,7 @@ struct DownloadedView: View {
                         ForEach(files, id: \.path) { file in
                             Button { shareFile = file } label: {
                                 HStack {
-                                    Image(systemName: "shippingbox.fill").foregroundStyle(.accentColor)
+                                    Image(systemName: "shippingbox.fill").foregroundStyle(Color.accentColor)
                                     VStack(alignment: .leading) {
                                         Text(file.lastPathComponent).lineLimit(2).foregroundStyle(.primary)
                                         Text(sizeText(file)).font(.caption).foregroundStyle(.secondary)
